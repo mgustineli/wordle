@@ -1433,6 +1433,7 @@ penal
 pence
 penne
 penny
+peony
 perch
 peril
 perky
