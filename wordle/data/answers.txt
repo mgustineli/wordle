@@ -34,6 +34,7 @@ after
 again
 agape
 agate
+agave
 agent
 agile
 aging
@@ -1615,6 +1616,7 @@ reign
 relax
 relay
 relic
+remap
 remit
 renal
 renew
